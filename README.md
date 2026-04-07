@@ -109,4 +109,3 @@ By default, results are written to `outputs/` (override with `--output-dir`).
 
 - `.gitignore` excludes local environments (`.venv/`), generated artifacts (`outputs/`), notebook checkpoints, and `.env` / `.env.*`.
 - If you plan to publish the repo, commit notebooks without stored outputs unless you intentionally want outputs in git.
-# Portfolio-Weights-Optimizer
